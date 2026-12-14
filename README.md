@@ -13,13 +13,13 @@ Este funcionamiento garantiza equidad en el reparto de CPU, evita por completo l
 *Si el quantum se agota con trabajo pendiente, el sistema interrumpe este proceso y lo manda a la cola de listos.
 *El cambio de contexto no consume tiempo, si un proceso nuevo llega al instante de que un quantum termine, el proceso nuevo se pone antes en la cola que el proceso anterior. 
 
-##Compliaciones y Ejecuciones
+## Compliaciones y Ejecuciones
 '''bash
 gcc -Wall -Wextra round_robin.c -o round_robin
 ./round_robin
 
 Los ejemplos fueron ejecutados con el algoritmo implementado en round_robin.c, se añade la salida de dicha ejecución.
-1. Ejemplo 1
+* **1. Ejemplo 1**
 
 Numero de procesos (1-10): 4
 Quantum: 3
@@ -41,7 +41,7 @@ Espera promedio: 7.00
 Retorno promedio: 11.00
 Respuesta promedio: 2.75
 
-2. Ejemplo Propio 
+* **2. Ejemplo Propio** 
 Numero de procesos (1-10): 5
 Quantum: 3
 Proceso 1 (nombre llegada rafaga): P1 0 6
@@ -64,7 +64,7 @@ Espera promedio: 8.20
 Retorno promedio: 12.20
 Respuesta promedio: 4.20
 
-3. Ejemplo comparativo común
+* **3. Ejemplo comparativo común**
 Numero de procesos (1-10): 5
 Quantum: 3
 Proceso 1 (nombre llegada rafaga): P1 0 6
@@ -87,6 +87,6 @@ Espera promedio: 6.80
 Retorno promedio: 11.40
 Respuesta promedio: 3.20
 
-##Conclusiones
+## Conclusiones
 *El algoritmo evita que procesos largos bloqueen a procesos cortos, de esta manera logra tiempos de respuesta promedio bajos, elimina por completo la inanición. 
 
